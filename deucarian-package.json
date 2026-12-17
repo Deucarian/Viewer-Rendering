@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.viewer-rendering",
-  "displayName": "Deucarian Viewer Rendering",
+  "displayName": "KernKit Viewer Rendering",
   "samplePolicy": "compiled-example",
   "operationalPackage": true,
   "ownedCapabilities": [
