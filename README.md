@@ -1,7 +1,7 @@
-# Deucarian Viewer Rendering
+# KernKit Viewer Rendering
 
-`com.deucarian.viewer-rendering` owns the reusable visual baseline for Deucarian
-3D viewers: the canonical camera pose, directional light, URP quality policy,
+`com.deucarian.viewer-rendering` owns the reusable visual baseline for 3D viewers
+built with KernKits: the canonical camera pose, directional light, URP quality policy,
 neutral ambient/reflection environment, post-processing profiles, and themed
 gradient sky.
 
