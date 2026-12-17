@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.viewer-rendering",
   "version": "0.1.1",
-  "displayName": "Deucarian Viewer Rendering",
+  "displayName": "KernKit Viewer Rendering",
   "description": "Reusable reference viewer rendering, camera, lighting, post-processing, reflection, and themed environment composition.",
   "unity": "6000.0",
   "author": {
@@ -13,7 +13,7 @@
   },
   "license": "MIT",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "viewer",
     "rendering",
     "urp",
